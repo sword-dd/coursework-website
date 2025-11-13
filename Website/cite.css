@@ -1,0 +1,107 @@
+.citecont {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 15px;
+    padding: 50px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.ptitle {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 42px;
+    color: #333;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+.psubtitle {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+.citesec {
+    margin-bottom: 40px;
+}
+
+.sectitle {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 24px;
+    color: #5672ec;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #5672ec;
+}
+
+.citel {
+    list-style: none;
+    padding: 0;
+}
+
+.citeitem {
+    background: #f8f9fa;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border-left: 4px solid #5672ec;
+    transition: all 0.3s ease;
+}
+
+.citeitem:hover {
+    background: #e9ecef;
+    border-left-color: #6c3c9c;
+    transform: translateX(5px);
+}
+
+.citelabel {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.citelink {
+    color: #5672ec;
+    text-decoration: none;
+    font-size: 13px;
+    line-height: 1.6;
+    }
+
+.citelink:hover {
+    text-decoration: underline;
+    color: #6c3c9c;
+}
+
+.homebtn {
+    display: inline-block;
+    background: linear-gradient(135deg, #5672ec 0%, #6c3c9c 100%);
+    color: #fff;
+    padding: 12px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 30px;
+    transition: all 0.3s ease;
+}
+
+.homebtn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(86,114,236,0.4);
+}
+
+@media (max-width: 768px) {
+    .citecont {
+        padding: 30px 20px;
+    }
+
+    .ptitle {
+        font-size: 32px;
+    }
+
+    .sectitle {
+        font-size: 20px;
+    }
+}

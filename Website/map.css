@@ -1,0 +1,29 @@
+.thrbox .map-container {
+    width: 100%;
+    height: 350px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 15px #000000;
+    margin-top: 10px;
+}
+
+.thrbox .map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+
+
+
+/*Device Responsivness*/
+
+@media (max-width: 800px) {
+    .thrbox .map-container {
+        height: 250px;
+    }
+    
+    .secondsec {
+        flex-direction: column;
+    }
+}

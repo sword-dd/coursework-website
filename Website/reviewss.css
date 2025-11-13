@@ -1,0 +1,141 @@
+body {
+    background: linear-gradient(135deg, #5672ec 0%, #6c3c9c 100%) !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.catcontainer {
+    max-width: 1200px;
+    width: 100%;
+    text-align: center;
+    margin: 0 auto;
+    padding: 120px 20px 80px 20px; 
+}
+
+.pagehead {
+    margin-bottom: 60px;
+}
+
+.mtitle {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 60px;
+    color: #fff;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    text-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+}
+
+.subtitle {
+    font-size: 20px;
+    color: #e0e0e0;
+    font-weight: 300;
+}
+
+.catgrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.catcard {
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-decoration: none;
+    color: inherit;
+    padding: 40px 30px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 250px;
+}
+
+.catcard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(86, 114, 236, 0.4);
+}
+
+.catcontent {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.cattitle {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.catdesc {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.category-btn {
+    display: inline-block;
+    background: #5672ec;
+    color: #fff;
+    padding: 10px 25px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    align-self: center;
+}
+
+.catcard:hover .category-btn {
+    background: #6c3c9c;
+}
+
+/* Responsiveness */
+@media (max-width: 1024px) {
+    .catcontainer {
+    padding: 100px 20px 60px 20px;
+    }
+
+    .catgrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    }
+
+    .catcard:nth-child(3) {
+    grid-column: 1 / -1;
+    max-width: 500px;
+    margin: 0 auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .catcontainer {
+    padding: 90px 15px 50px 15px;
+    }
+
+    .mtitle {
+    font-size: 36px;
+    }
+
+    .catgrid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    }
+
+    .catcard {
+    min-height: 220px;
+    }
+
+    .cattitle {
+    font-size: 22px;
+    }
+}

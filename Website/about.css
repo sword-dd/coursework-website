@@ -1,0 +1,40 @@
+.about-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 100px 20px 60px 20px;
+}
+
+.about-box {
+  background: #845cce;
+  border-radius: 15px;
+  padding: 40px;
+  max-width: 700px;
+  width: 100%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.about-box h1 {
+  font-family: 'Orbitron', sans-serif;
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.about-box p {
+  color: #dfdfdf;
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+/*Device Responsivness*/
+@media (max-width: 800px) {
+  .about-container {
+    padding: 80px 15px 40px 15px;
+  }
+
+  .about-box {
+    padding: 30px 20px;
+  }
+}
